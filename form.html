@@ -1,95 +1,37 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Form in table </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive HTML form practice project by Nazir Ahmed.">
+  <title>Registration Form | HTML Practice</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-	<form>
-               <table border="2" width="800" height="500" bgcolor="orange" align="center">
-                <tr>
-                	  <td>Enter your first Name</td><td><input type="tex"size="40" required></td>
-
-
-                </tr>
-                <tr>
-                	 <td>Enter your last Name</td><td><input type="text"size="40"readonly></td>
-
-
-                </tr>
-                       <tr>
-                             <td>Enter your Password</td><td><input type="Password" size="40"required> </td>                      	
- 
-
-                       </tr>
-                       <tr>
-                       	  <td>Gender</td><td><input type="radio" name="Gender">Male 
-                       	 <input type="radio" name="Gender">Female </td>
-
-                       </tr>
-                       <tr>
-                       <td>Languages</td> <td>
-                       	 <input type="checkbox">English
-                       	 <input type="checkbox">Urdu
-                   	 <input type="checkbox">Russian 
-                      	 <input type="checkbox">Chines
-
-                       </td>    	          
-
-                       </tr>
-                        <tr>
-                        	 <td>Enter your Emails</td><td><input type="Emails" size="40"> </td>
-
-                        </tr>
-                        <tr>
-                        	<td>Website</td><td> <input type="URL"size="40" name="">
-                        		
-                        	</td>
-
-                        </tr>
-                        <tr>
-                        	 <td>Upload</td>
-                        	<td> <input type="File"></td>
-
-                        </tr>
-                         <tr>
-                         	  <td>Date and Time</td><td><input type="Datetime-local" size="40" name=""> </td>
-
-                         </tr>
-                         <tr>
-                         	 <td>Color</td>
-                         	<td> <input type="Color"size="40" name=""></td>
-
-
-                         </tr>
-                               <tr>
-                               	     <td>Countries</td>
-                               	     <td>
-                               	     <select>
-                               	     	    <option>Pakistan </option>
-                               	     	    <option>China</option>
-                               	     	    <option>Russia</option>
-                               	     	    <option>America</option>
-                                       
-
-                               	     </select>
-                                     
-                                     </td>
-
-                               </tr>
-                               <tr align="center"> 
-                                    <td colspan="2"><input type="Submit" value="Submit">
-                                    <input type="reset" value="reset"> 
-                                     </td>
-                                     
-
-                               </tr>
-
-
-               </tabl>
-         </form>
-            
-
+  <main class="page-shell">
+    <section class="form-card" aria-labelledby="page-title">
+      <p class="eyebrow">FRONT-END PRACTICE PROJECT</p>
+      <h1 id="page-title">Registration Form</h1>
+      <p class="intro">A simple demonstration of common HTML form controls and browser validation.</p>
+      <form action="#" method="get">
+        <div class="form-grid">
+          <label>First name<input type="text" name="firstName" placeholder="Enter first name" required></label>
+          <label>Last name<input type="text" name="lastName" placeholder="Enter last name" required></label>
+          <label>Email address<input type="email" name="email" placeholder="name@example.com" required></label>
+          <label>Password<input type="password" name="password" minlength="8" placeholder="At least 8 characters" required></label>
+          <fieldset class="full-width"><legend>Gender</legend><label class="choice"><input type="radio" name="gender" value="male"> Male</label><label class="choice"><input type="radio" name="gender" value="female"> Female</label><label class="choice"><input type="radio" name="gender" value="prefer-not-to-say"> Prefer not to say</label></fieldset>
+          <fieldset class="full-width"><legend>Languages</legend><label class="choice"><input type="checkbox" name="languages" value="english"> English</label><label class="choice"><input type="checkbox" name="languages" value="urdu"> Urdu</label><label class="choice"><input type="checkbox" name="languages" value="pashto"> Pashto</label></fieldset>
+          <label>Website<input type="url" name="website" placeholder="https://example.com"></label>
+          <label>Country<select name="country"><option value="">Choose a country</option><option>Pakistan</option><option>China</option><option>Russia</option><option>United States</option></select></label>
+          <label>Preferred date and time<input type="datetime-local" name="appointment"></label>
+          <label>Favourite colour<input type="color" name="colour" value="#2563eb"></label>
+          <label class="full-width">Upload a file<input type="file" name="attachment"></label>
+        </div>
+        <div class="actions"><button type="submit">Submit form</button><button class="secondary" type="reset">Reset</button></div>
+      </form>
+      <p class="note">Learning demo only. This form does not send or store data on a server.</p>
+    </section>
+    <footer>Built by Nazir Ahmed · HTML &amp; CSS practice</footer>
+  </main>
 </body>
 </html>
