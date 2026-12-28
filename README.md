@@ -45,6 +45,7 @@ form-project/
 - **HTML structure:** `main`, `section`, `form`, `label`, `fieldset`, and `legend` organise the page and its controls.
 - **Input types:** each input type gives the browser a suitable control and, where applicable, built-in validation.
 - **CSS Grid:** the form uses a two-column grid on wider screens and switches to one column on smaller screens.
+- **Demo JavaScript:** prevents a real submission and displays an accessible message; it does not transmit or save entered data.
 - **Responsive design:** the viewport meta tag and media query help the layout fit mobile screens.
 - **Accessibility:** labels describe their controls, fieldsets group related choices, and focus styles help keyboard users see the active control.
 
