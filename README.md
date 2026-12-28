@@ -1,39 +1,49 @@
-# HTML Form Practice
+# Responsive Registration Form
 
-A beginner front-end practice project for exploring common HTML form elements and page structure.
+A front-end practice project demonstrating common HTML form controls with a clean, responsive layout.
 
-## What this project demonstrates
-
-- Text and password input fields
-- Radio buttons and checkboxes
-- A select menu
-- File, date/time, color, and URL input types
-- Submit and reset controls
-- Basic HTML table-based layout
-
-## Getting started
+## Preview locally
 
 1. Clone or download this repository.
-2. Open `form.html`, `website.html`, or `index.html.html` in a web browser.
-3. Explore the form controls and their behaviour.
+2. Open `form.html` in a modern browser.
+3. Keep `styles.css` in the same folder so the design loads correctly.
 
-No build tools or package installation are required.
+No packages, build tools, or backend are required.
 
-## Technologies
+## Features
 
-- HTML
+- Responsive two-column form layout that adapts to mobile screens
+- Accessible labels and grouped radio/checkbox controls
+- Email, password, URL, file, date/time, and colour inputs
+- Country dropdown, submit and reset buttons
+- Browser-native required-field and minimum-length validation
 
-## Learning goals
+## Tech stack
 
-This repository is a learning exercise focused on HTML forms and semantic page structure. It does not include a backend, database, or server-side form processing.
+- HTML5
+- CSS3
+
+## Project structure
+
+```text
+form-project/
+├── form.html       # Main form page
+├── styles.css      # Responsive styling
+├── website.html    # Earlier practice page
+├── index.html.html # Earlier practice page
+└── README.md
+```
+
+## Scope
+
+This is a client-side learning demo. It does not send form data to a server or store personal information.
 
 ## Future improvements
 
-- Correct and validate HTML markup.
-- Add accessible labels and meaningful input names.
-- Improve the layout with responsive CSS.
-- Add client-side validation with JavaScript.
+- Add JavaScript validation and helpful inline error messages.
+- Connect a secure backend when real form submission is required.
+- Add automated accessibility and browser testing.
 
 ---
 
-Created as part of my front-end development learning journey.
+Created by **Nazir Ahmed** while practising front-end development.
