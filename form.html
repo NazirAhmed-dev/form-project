@@ -13,7 +13,7 @@
       <p class="eyebrow">FRONT-END PRACTICE PROJECT</p>
       <h1 id="page-title">Registration Form</h1>
       <p class="intro">A simple demonstration of common HTML form controls and browser validation.</p>
-      <form action="#" method="get">
+      <form id="registration-form" action="#" method="post">
         <div class="form-grid">
           <label>First name<input type="text" name="firstName" placeholder="Enter first name" required></label>
           <label>Last name<input type="text" name="lastName" placeholder="Enter last name" required></label>
@@ -29,9 +29,11 @@
         </div>
         <div class="actions"><button type="submit">Submit form</button><button class="secondary" type="reset">Reset</button></div>
       </form>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       <p class="note">Learning demo only. This form does not send or store data on a server.</p>
     </section>
     <footer>Built by Nazir Ahmed · HTML &amp; CSS practice</footer>
   </main>
+  <script src="form-demo.js" defer></script>
 </body>
 </html>
